@@ -1,5 +1,7 @@
 # Project Ghostframe
 
+[Comprendre GFS2 et vérifier une conversion](https://github.com/zakariagharzouli/project-ghostframe/wiki/GFS2-et-compatibilit%C3%A9)
+
 Deux parcours pour travailler avec des images qui passent par des conversions. **Ghostframe Replay** rejoue les annotations d’une capture. **Project Ghostframe pour Python** crée et inspecte des PNG/APNG pour les expériences de recherche.
 
 ## Rejouer une capture
